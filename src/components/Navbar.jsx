@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 
 const NAV_LINKS = [
   { label: 'Home',           href: '#home' },
-  { label: 'Our Speciality', href: '#speciality' },
   { label: 'Products',       href: '#products' },
   { label: 'Training',       href: '#training' },
   { label: 'Clients',        href: '#clients' },

@@ -1,3 +1,5 @@
+# Live link: https://power-potential.vercel.app
+
 # PowerPotential — React + Vite + Tailwind CSS
 
 A pixel-perfect, fully responsive fitness landing page with complete authentication flow built for the Front-End Job Interview Task.
